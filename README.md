@@ -1,16 +1,36 @@
 ## Hi there 👋
+<h1 align="center">Hi 👋, I'm Shakir Hussain</h1>
 
-<!--
-**shakirhussain3007/shakirhussain3007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Full Stack Developer | Node.js | Express.js | MongoDB</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 BS Computer Science Student
+- 🌱 Currently learning Backend Development
+- 💻 Building scalable web applications using Node.js
+- 📫 Reach me: your-email@example.com
+
+---
+
+## 🚀 Tech Stack
+
+- JavaScript
+- Node.js
+- Express.js
+- MongoDB
+- HTML5
+- CSS3
+- Git
+- GitHub
+
+---
+
+## 📌 Current Project
+
+- 🎉 Event Management System
+
+---
+
+⭐ Thanks for visiting my profile!
