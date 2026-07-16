@@ -4,7 +4,7 @@
 <h3 align="center">Computer Science Student | Full Stack Web Developer</h3>
 
 <p align="center">
-I love building scalable web applications using Node.js, Express.js, MongoDB, and React.
+I love building scalable web applications using Node.js, Express.js, MongoDB, and React.js.
 </p>
 
 ---
@@ -13,10 +13,17 @@ I love building scalable web applications using Node.js, Express.js, MongoDB, an
 
 - 🎓 BS Computer Science Student (SMIU)
 - 💻 Full Stack Web Developer
-- 🌱 Currently working on an Event Management System
+- 🌱 Currently building an Event Management System
 - 🚀 Learning Backend Development & Cloud Technologies
 - 📍 Karachi, Pakistan
-- 📫 Email: shakirhussain837383@gmail.com
+
+---
+
+## 📫 Connect With Me
+
+- 📧 **Email:** shakirhussain837383@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/shakir-hussain-48817431b
+- 💻 **GitHub:** https://github.com/shakirhussain3007
 
 ---
 
@@ -43,4 +50,4 @@ I love building scalable web applications using Node.js, Express.js, MongoDB, an
 
 ---
 
-⭐ Thank you for visiting my profile.
+⭐ Thanks for visiting my profile! Feel free to connect with me.
