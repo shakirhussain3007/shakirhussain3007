@@ -22,7 +22,7 @@ I love building scalable web applications using Node.js, Express.js, MongoDB, an
 ## 📫 Connect With Me
 
 - 📧 **Email:** shakirhussain837383@gmail.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/shakir-hussain-48817431b
+- 💼 **LinkedIn:** https://www.linkedin.com/in/shakirhussain-/
 - 💻 **GitHub:** https://github.com/shakirhussain3007
 
 ---
